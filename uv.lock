@@ -1,10 +1,10 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.14'",
     "python_full_version >= '3.12' and python_full_version < '3.14' and sys_platform == 'emscripten'",
-    "(python_full_version < '3.14' and sys_platform != 'emscripten') or (python_full_version < '3.12' and sys_platform == 'emscripten')",
+    "python_full_version < '3.12' or (python_full_version >= '3.12' and python_full_version < '3.14' and sys_platform != 'emscripten')",
 ]
 
 [[package]]
@@ -40,19 +40,19 @@ wheels = [
 
 [[package]]
 name = "approval-utilities"
-version = "19.1.1"
+version = "21.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e1/9c/4dcc7cd6c1fa317551b277e3a1be8a4d25c8f6d34bbaa51096f1211670f9/approval_utilities-19.1.1.tar.gz", hash = "sha256:33bd42b568bddae052f97e4d2b2061835b2ddba2262b857dedd895bde975f450", size = 37282, upload-time = "2026-08-02T19:04:41.783Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d1/32/351a6e6e9717fdd5f492a9da9ddeb120c594e2709cf802ffdeb4fc0b29e3/approval_utilities-21.1.2.tar.gz", hash = "sha256:b3b65a4df3286ce6783bd00e0a36785faed18e0f6b265b0afe595fb86a47bb7c", size = 39623, upload-time = "2026-12-06T21:26:13.995Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b6/b0/82d773072afb0c609eccf46094bbad8273ca2aba9cac5944d97b66fd5ddc/approval_utilities-19.1.1-py3-none-any.whl", hash = "sha256:1c4e3dbf62d94da0bfc4da1199474744f7389b191d69b3d7c2a3eae524b0f97c", size = 19814, upload-time = "2026-08-02T19:04:40.621Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/c6/22f41a1e4cb5195bc5f376dd9b0d7cfaf545eb403a02360623b45ce859ff/approval_utilities-21.1.2-py3-none-any.whl", hash = "sha256:3f761d6fbea0b03cec8e9bbce0cf4e8b269ffb2bdcf2131a9893b01c2ad91740", size = 19882, upload-time = "2026-12-06T21:26:13.186Z" },
 ]
 
 [[package]]
 name = "approvaltests"
-version = "19.1.1"
+version = "21.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "allpairspy" },
@@ -66,9 +66,9 @@ dependencies = [
     { name = "testfixtures" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3a/a1/40de2221002e3b600ded229e2850ad4204036ffc98e585f0ba19de373f9e/approvaltests-19.1.1.tar.gz", hash = "sha256:0b049a815e5c8462a8dfde2b781bb5956c822e980b8ddd8c270a657a4d78dda3", size = 66644, upload-time = "2026-08-02T19:04:47.884Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f0/75/fabee0d1ffb5a385ecf780e86ed9b18d69c51fcf799003aebe8964963bb6/approvaltests-21.1.2.tar.gz", hash = "sha256:73fbd27ca00b308bd13db67954713f4f630675bee2fef86f6ebbebddf751f45a", size = 70723, upload-time = "2026-12-06T21:26:18.732Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6d/f0/acac29783503bae6204032d6f36a973db44fd92208db956ae549e4cca851/approvaltests-19.1.1-py3-none-any.whl", hash = "sha256:b31c288107038742580105dbe0445524a86ae09add10271ba2342aef3a939045", size = 68678, upload-time = "2026-08-02T19:04:46.43Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/f1/27835c45b914af4fc9bd3f50c53b8559a8f626c9de2f8401a00dce315a7f/approvaltests-21.1.2-py3-none-any.whl", hash = "sha256:5fbf1b2dfd17acf6453e654f7691255147e2274111ebfaef37ef0e7209567057", size = 71929, upload-time = "2026-12-06T21:26:17.781Z" },
 ]
 
 [[package]]
